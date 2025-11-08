@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+	  <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	  <PackageId>mumcu.Tools.Core</PackageId>
+	  <Version>1.0.0</Version>
+	  <Authors>Emre Mumcu</Authors>
+	  <Company>Emre Mumcu</Company>
+	  <Description>Core Csharp Code Tools</Description>
+	  <PackageOutputPath>../nupkgs</PackageOutputPath>
+	  <Title>Core C# Code Tools</Title>
+	  <Copyright>Emre Mumcu</Copyright>
+	  <RepositoryType>git</RepositoryType>
+	  <PackageTags>c#; csharp; tools</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>
